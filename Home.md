@@ -1,1 +1,2 @@
-**Witamy serdecznie na naszej stronie Twoje-auto.com. Głównie zajmujemy się sprzedażą samochodów jak i skupnem. Wystarczy, że wybierzesz jaki model samochodu chciałbyś/chciałabyś kupić oraz rocznik auta, który Cię interesuje. Pozdrawiamy ekipa Twoje-auto.com**
+**Witamy serdecznie na naszej stronie Twoja-wypożyczalnia.pl. Zajmujemy się wypożyczaniem drogich oraz bardzo ekskluzywnych samochodów na wyjazd biznesowy,do flexowania się  czy randkę :). 
+ Pozdrawiamy ekipa Twoja-wypożyczalnia.pl**
