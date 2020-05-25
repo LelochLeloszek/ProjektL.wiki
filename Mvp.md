@@ -1,7 +1,7 @@
 * Ekipa sprzątająca samochody<br>
-- odkurzenie<br>
-- umycie auta<br>
-- pięniądze na zapłatę dla tych osób<br>
+-odkurzenie<br>
+-umycie auta<br>
+-pięniądze na zapłatę dla tych osób<br>
 * Pieniądze aby wypożyczane samochody mieć na własność<br>
 -zakup samochodów<br>
 -zakup opon letnich/zimowych do każdego auta<br>
