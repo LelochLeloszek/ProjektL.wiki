@@ -3,8 +3,8 @@
 - umycie auta
 - pięniądze na zapłatę dla tych osób
 <br>
-* Pieniądze aby wypożyczane samochody mieć na własność
--zakup samochodów
+* Pieniądze aby wypożyczane samochody mieć na własność<br>
+-zakup samochodów<br>
 -zakup opon letnich/zimowych do każdego auta
 <br>
 * Wyposażenie się w szampany lub inne napoje alkoholowe
