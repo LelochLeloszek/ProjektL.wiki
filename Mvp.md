@@ -1,0 +1,15 @@
+* Ekipa sprzątająca samochody
+- odkurzenie
+- umycie auta
+- pięniądze na zapłatę dla tych osób
+
+* Pieniądze aby wypożyczane samochody mieć na własność
+-zakup samochodów
+-zakup opon letnich/zimowych do każdego auta
+
+* Wyposażenie się w szampany lub inne napoje alkoholowe
+-potrzebne kilkanaście sztuk 1 rodzaju danego alkoholu
+-miejsce do przechowywania 
+-porządek oraz czyste miejsce
+
+  
