@@ -1,4 +1,4 @@
-* Ekipa sprzątająca samochody
+* Ekipa sprzątająca samochody<br>
 - odkurzenie
 - umycie auta
 - pięniądze na zapłatę dla tych osób
@@ -7,7 +7,7 @@
 -zakup samochodów<br>
 -zakup opon letnich/zimowych do każdego auta
 <br>
-* Wyposażenie się w szampany lub inne napoje alkoholowe
+* Wyposażenie się w szampany lub inne napoje alkoholowe<br>
 -potrzebne kilkanaście sztuk 1 rodzaju danego alkoholu
 -miejsce do przechowywania 
 -porządek oraz czyste miejsce
