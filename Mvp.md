@@ -8,8 +8,8 @@
 -zakup opon letnich/zimowych do każdego auta
 <br>
 * Wyposażenie się w szampany lub inne napoje alkoholowe<br>
--potrzebne kilkanaście sztuk 1 rodzaju danego alkoholu
--miejsce do przechowywania 
+-potrzebne kilkanaście sztuk 1 rodzaju danego alkoholu<br>
+-miejsce do przechowywania <br>
 -porządek oraz czyste miejsce
 
   
